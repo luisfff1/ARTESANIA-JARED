@@ -1,0 +1,142 @@
+/* ====== Fondo con imagen clara y nítida ====== */
+body {
+  background: url("../imagenes/banner.png") no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Eliminamos el desenfoque anterior */
+body::before {
+  content: none;
+}
+
+/* ====== Navbar ====== */
+.navbar.bg-red {
+  background-color: rgba(192, 57, 43, 0.95) !important;
+}
+.navbar-brand span {
+  color: #fff;
+  font-size: 1.3rem;
+}
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #ffeaa7 !important;
+}
+
+/* ====== Título y descripción ====== */
+.titulo {
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+.descripcion {
+  font-size: 1.1rem;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* ====== Tarjeta del formulario ====== */
+.card {
+  background: rgba(255, 255, 255, 0.9); /* translúcido, permite ver el fondo */
+  border-radius: 15px;
+  border: 2px solid #f5b7b1;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(192, 57, 43, 0.25);
+}
+
+/* ====== Campos del formulario ====== */
+.form-control {
+  border: 2px solid #eee;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.95);
+}
+.form-control:focus {
+  border-color: #e74c3c;
+  box-shadow: 0 0 8px rgba(231, 76, 60, 0.4);
+}
+
+/* ====== Botón Enviar ====== */
+.btn-enviar {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(192, 57, 43, 0.3);
+}
+.btn-enviar:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff6b6b, #d63031);
+  box-shadow: 0 8px 25px rgba(192, 57, 43, 0.4);
+}
+
+/* ====== Botón Volver ====== */
+.btn-volver {
+  background-color: #c0392b;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-volver:hover {
+  background-color: #e74c3c;
+  transform: translateY(-3px);
+}
+
+/* ====== Modal ====== */
+.modal-content {
+  border-radius: 20px;
+  border: 3px solid #f5b7b1;
+  box-shadow: 0 8px 25px rgba(192, 57, 43, 0.2);
+}
+.modal-title {
+  color: #c0392b;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: rgba(192, 57, 43, 0.95);
+}
+.footer p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.footer-social a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+.footer-social a:hover {
+  color: #ffeaa7;
+  transform: scale(1.2);
+}
+
+/* ====== Responsivo ====== */
+@media (max-width: 768px) {
+  .titulo {
+    font-size: 1.8rem;
+  }
+  .descripcion {
+    font-size: 1rem;
+  }
+  .btn-enviar {
+    width: 100%;
+  }
+}

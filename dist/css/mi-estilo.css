@@ -1,0 +1,243 @@
+/* ===== COLORES PRINCIPALES ===== */
+.bg-red { background-color: #8b0000; }
+.text-red { color: #8b0000; }
+
+/* ===== HERO ===== */
+/* ===== HERO ===== */
+.hero {
+  background-image: url("../imagenes/banner.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.8s ease, filter 0.8s ease;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  transition: background 0.8s ease;
+  z-index: 0;
+}
+
+/* Contenido centrado y bajado */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.8s ease, text-shadow 0.8s ease;
+  padding-top: 350px; /* 🔽 AJUSTA ESTA ALTURA */
+}
+
+/* Puedes cambiar este valor (200px) si quieres más o menos espacio */
+@media (max-width: 768px) {
+  .hero-content {
+    padding-top: 150px; /* Ajuste para pantallas pequeñas */
+  }
+}
+
+/* ===== EFECTO HOVER EN HERO ===== */
+.hero:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.hero:hover::before {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.hero:hover .hero-content {
+  transform: scale(1.05);
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.9);
+}
+
+/* ===== BOTÓN ANIMADO ===== */
+.btn-explorar {
+  display: inline-block;
+  background: #fff;
+  color: #a00;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 12px 35px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-explorar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.7), transparent);
+  transition: all 0.6s ease;
+}
+
+.btn-explorar:hover {
+  background: #a00;
+  color: #fff;
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+}
+
+.btn-explorar:hover::before {
+  left: 100%;
+}
+
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #8b0000;
+  color: #000000c1;
+}
+
+.footer .social-container {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-btn {
+  background-color: #fff;
+  color: #8b0000;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background-color: #fff;
+  transform: scale(1.15);
+}
+
+/* Colores por red */
+.facebook { color: #1877F2; }
+.instagram { color: #E4405F; }
+.whatsapp { color: #25D366; }
+
+/* ===== COLORES ===== */
+.bg-red { background-color: #8b0000; }
+.text-red { color: #8b0000; }
+
+/* ===== BANNER NOSOTROS ===== */
+.nosotros-banner {
+  background: url('https://www.artesaniasdelperu.gob.pe/img/portada2.jpg') center/cover no-repeat;
+  height: 50vh;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  line-height: 1.7;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #8b0000;
+  color: #fff;
+}
+
+.social-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-btn {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  color: #8b0000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.social-btn:hover {
+  transform: scale(1.1);
+}
+
+.facebook { color: #1877f2; }
+.instagram { color: #e4405f; }
+.whatsapp { color: #25d366; }
+
+
+/* --- Animación para enlaces del menú --- */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #ff5722; /* color naranja vibrante (puedes cambiarlo) */
+  transform: scale(1.1);
+  text-decoration: underline;
+}
+
+/* --- Animación para las imágenes de las tarjetas --- */
+.card-img-top {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.card-img-top:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* --- Opcional: efecto suave para botones --- */
+.btn:hover, .btn:focus {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+/* ====== Sección multimedia ====== */
+.multimedia-section {
+  background: #fff5f3;
+}
+
+.card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(192, 57, 43, 0.25);
+}
+
+.card-title {
+  color: #c0392b;
+}
+
+.btn-vermas {
+  background-color: #c0392b;
+  color: #fff;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-vermas:hover {
+  background-color: #e74c3c;
+  transform: scale(1.05);
+}
+
+
+

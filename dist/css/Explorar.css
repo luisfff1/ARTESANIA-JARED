@@ -1,0 +1,70 @@
+/* ===== EXPLORAR MÁS - ESTILOS ===== */
+
+.explorar-banner {
+  background: url('../imagenes/banner\ 3.png') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 140px 20px;
+  position: relative;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.explorar-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.explorar-banner h1,
+.explorar-banner p {
+  position: relative;
+  z-index: 2;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== TARJETAS ===== */
+.categoria-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categoria-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.categoria-card img {
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.categoria-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ===== BOTÓN VOLVER ===== */
+.btn-volver {
+  background-color: #b00000;
+  color: white;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-volver:hover {
+  background-color: white;
+  color: #b00000;
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
